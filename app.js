@@ -4,7 +4,7 @@ const app = express();
 const port = process.env.PORT || 80;
 
 app.get('/', (req, res) => {
-  res.send('Hello from DevOps with Azure App Service!');
+  res.send('Hello again from DevOps!');
 });
 
 app.listen(port, () => {
